@@ -17,7 +17,8 @@ My personal portfolio website, built with HTML, CSS and JavaScript.
 | `index.html` | Page structure and content |
 | `style.css` | Styling and layout |
 | `script.js` | Interactivity |
-| `joy 03.jpg` | Profile photo |
+| `joy.png` | Profile photo (hero) |
+| `joy 03.jpg` | Older profile photo |
 | `Joy_Data_Analytics_CV.pdf` | Downloadable CV |
 
 ## Run it locally

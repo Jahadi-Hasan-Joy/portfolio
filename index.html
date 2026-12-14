@@ -5,104 +5,350 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Md Jahadi Hasan Joy | Portfolio</title>
 
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Inter:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/devicon.min.css" />
     <link rel="stylesheet" href="style.css" />
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet"/>
   </head>
 
   <body>
-    <!-- NAVBAR -->
-    <header>
-      <nav class="navbar">
-        <div class="logo">Md Jahadi Hasan Joy</div>
+    <!-- LOADER -->
+    <div class="loader" id="loader">
+      <div class="loader-inner">
+        <span class="loader-mark">JH</span>
+        <div class="loader-bar"><span></span></div>
+      </div>
+    </div>
 
-        <ul class="nav-links">
-          <li><a href="#home">Home</a></li>
-          <li><a href="#about">About</a></li>
-          <li><a href="#profiles">Profiles</a></li>
-          <li><a href="#contact">Contact</a></li>
+    <!-- SCROLL PROGRESS + CURSOR GLOW -->
+    <div class="progress" id="progress"></div>
+    <div class="cursor-glow" id="cursorGlow"></div>
+
+    <!-- NAVBAR -->
+    <header class="header" id="header">
+      <nav class="navbar">
+        <a href="#home" class="logo">
+          <span class="logo-mark">JH</span>
+          <span class="logo-text">Jahadi Hasan Joy</span>
+        </a>
+
+        <ul class="nav-links" id="navLinks">
+          <li><a href="#home" class="nav-link active">Home</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#projects" class="nav-link">Projects</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+          <li class="nav-cta-mobile">
+            <a href="Joy_Data_Analytics_CV.pdf" target="_blank" class="nav-link">Resume</a>
+          </li>
         </ul>
+
+        <a href="Joy_Data_Analytics_CV.pdf" target="_blank" class="nav-cta magnetic">Resume</a>
+
+        <button class="menu-btn" id="menuBtn" aria-label="Menu">
+          <span></span><span></span><span></span>
+        </button>
       </nav>
     </header>
 
-    <!-- HERO -->
-    <section id="home" class="hero">
-      <div class="hero-container">
+    <main>
+      <!-- HERO -->
+      <section id="home" class="hero">
+        <div class="hero-bg">
+          <span class="blob blob-1"></span>
+          <span class="blob blob-2"></span>
+        </div>
 
-        <div class="hero-text">
-          <h1>Hi, I'm <span>Md Jahadi Hasan Joy</span></h1>
+        <div class="container hero-grid">
+          <div class="hero-text">
+            <div class="eyebrow reveal">
+              <span class="pulse"></span> Open to C# ASP.NET Core roles
+            </div>
 
-          <h2>Software Engineering Aspirant</h2>
+            <h1 class="hero-title reveal" style="--d: 0.1s">
+              Md Jahadi <br />
+              Hasan <em>Joy</em>
+            </h1>
 
-          <p>
-            Competitive Programmer • ICPC Dhaka Regionalist 2022 •
-            Passionate about Data Science & Software Development
-          </p>
+            <h2 class="hero-role reveal" style="--d: 0.2s">
+              <span id="typed"></span><span class="caret"></span>
+            </h2>
 
-          <div class="hero-buttons">
-            <a href="#contact" class="btn primary">Contact Me</a>
-            <a href="Joy_Data_Analytics_CV.pdf" class="btn secondary" target="_blank">Resume</a>
+            <p class="hero-desc reveal" style="--d: 0.3s">
+              CSE graduate building backend systems and REST APIs with C# and
+              ASP.NET Core. Competitive programmer, ICPC Dhaka Regionalist 2022,
+              with a solid base in Data Analytics.
+            </p>
+
+            <div class="hero-buttons reveal" style="--d: 0.4s">
+              <a href="#contact" class="btn primary magnetic">
+                <span>Contact Me</span>
+                <svg viewBox="0 0 24 24" class="icon"><path d="M5 12h14M13 6l6 6-6 6" /></svg>
+              </a>
+              <a href="#projects" class="btn ghost magnetic"><span>View Projects</span></a>
+            </div>
+
+            <div class="hero-stats reveal" style="--d: 0.5s">
+              <div>
+                <strong><span class="count" data-count="500">0</span>+</strong>
+                <small>Problems Solved</small>
+              </div>
+              <div>
+                <strong><span class="count" data-count="3.8" data-decimals="2">0</span></strong>
+                <small>CGPA / 4.00</small>
+              </div>
+              <div>
+                <strong>2022</strong>
+                <small>ICPC Regionalist</small>
+              </div>
+            </div>
+          </div>
+
+          <div class="hero-visual reveal" style="--d: 0.25s">
+            <div class="photo-wrap">
+              <div class="photo-ring"></div>
+              <div class="photo-arch">
+                <img src="joy.png" alt="Md Jahadi Hasan Joy" />
+              </div>
+            </div>
+
+            <div class="hero-badges">
+              <div class="badge-card">
+                <span class="fc-icon">🏆</span>
+                <div><b>ICPC 2022</b><small>Dhaka Regional</small></div>
+              </div>
+              <div class="badge-card">
+                <span class="fc-icon">📄</span>
+                <div><b>UCICS 2025</b><small>Published Paper</small></div>
+              </div>
+            </div>
           </div>
         </div>
 
-        <div class="hero-image">
-          <img src="joy 03.jpg" alt="Md Jahadi Hasan Joy" />
+        <a href="#about" class="scroll-hint" aria-label="Scroll down"><span></span></a>
+      </section>
+
+      <!-- ABOUT (About + Skills + Achievements) -->
+      <section id="about" class="section">
+        <div class="container">
+          <div class="about-grid">
+            <div class="about-left">
+              <p class="kicker reveal">01 — About</p>
+              <h2 class="title reveal" style="--d: 0.1s">
+                Clean logic, <br />turned into <em>real software.</em>
+              </h2>
+              <p class="lead reveal" style="--d: 0.2s">
+                I am a Computer Science &amp; Engineering graduate from Varendra
+                University. I build backend systems and REST APIs with C# and
+                ASP.NET Core, using SQL and Entity Framework Core for data
+                handling.
+              </p>
+              <p class="lead reveal" style="--d: 0.3s">
+                My competitive programming background has sharpened how I break
+                down complex problems and write clean, logical solutions. I am
+                currently expanding into React for full-stack development.
+              </p>
+            </div>
+
+            <div class="achievements">
+              <div class="ach-card reveal tilt">
+                <span class="ach-icon">📝</span>
+                <h3>Published Research Paper</h3>
+                <p>UCICS 2025 — Undergraduate Conference on Intelligent Computing and Systems</p>
+              </div>
+              <div class="ach-card reveal tilt" style="--d: 0.1s">
+                <span class="ach-icon">🏆</span>
+                <h3>ICPC Contestant</h3>
+                <p>Asia Dhaka Regional 2022</p>
+              </div>
+              <div class="ach-card reveal tilt" style="--d: 0.2s">
+                <span class="ach-icon">💡</span>
+                <h3>500+ Problems Solved</h3>
+                <p>Codeforces &amp; LeetCode combined</p>
+              </div>
+              <div class="ach-card reveal tilt" style="--d: 0.3s">
+                <span class="ach-icon">🎓</span>
+                <h3>CGPA 3.80 / 4.00</h3>
+                <p>B.Sc. in CSE, Varendra University</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- SKILLS -->
+          <div class="skills-block">
+            <div class="skills-head">
+              <h3 class="sub-title reveal">Technical Skills</h3>
+              <div class="tabs reveal" style="--d: 0.1s" id="skillTabs">
+                <button class="tab active" data-group="backend">Backend &amp; Web</button>
+                <button class="tab" data-group="data">Data &amp; Analytics</button>
+                <button class="tab" data-group="lang">Languages</button>
+                <button class="tab" data-group="tools">Tools</button>
+              </div>
+            </div>
+
+            <div class="skills-grid" id="skillsGrid">
+              <div class="skill-card tilt" data-group="backend"><i class="devicon-csharp-plain colored"></i><span>C#</span></div>
+              <div class="skill-card tilt" data-group="backend"><i class="devicon-dotnetcore-plain colored"></i><span>ASP.NET Core</span></div>
+              <div class="skill-card tilt" data-group="backend"><i class="devicon-dot-net-plain colored"></i><span>Entity Framework Core</span></div>
+              <div class="skill-card tilt" data-group="backend"><span class="txt-icon">API</span><span>REST API</span></div>
+              <div class="skill-card tilt" data-group="backend"><i class="devicon-azuresqldatabase-plain colored"></i><span>SQL</span></div>
+              <div class="skill-card tilt" data-group="backend"><i class="devicon-html5-plain colored"></i><span>HTML</span></div>
+              <div class="skill-card tilt" data-group="backend"><i class="devicon-css3-plain colored"></i><span>CSS</span></div>
+              <div class="skill-card tilt" data-group="backend"><i class="devicon-react-original colored"></i><span>React <em>(learning)</em></span></div>
+              <div class="skill-card tilt" data-group="data"><i class="devicon-python-plain colored"></i><span>Python</span></div>
+              <div class="skill-card tilt" data-group="data"><i class="devicon-pandas-plain colored"></i><span>Pandas</span></div>
+              <div class="skill-card tilt" data-group="data"><i class="devicon-numpy-plain colored"></i><span>NumPy</span></div>
+              <div class="skill-card tilt" data-group="data"><i class="devicon-matplotlib-plain colored"></i><span>Matplotlib</span></div>
+              <div class="skill-card tilt" data-group="data"><i class="devicon-scikitlearn-plain colored"></i><span>Scikit-learn</span></div>
+              <div class="skill-card tilt" data-group="data"><span class="txt-icon">BI</span><span>Power BI</span></div>
+              <div class="skill-card tilt" data-group="data"><i class="devicon-jupyter-plain colored"></i><span>Jupyter</span></div>
+              <div class="skill-card tilt" data-group="lang"><i class="devicon-cplusplus-plain colored"></i><span>C++</span></div>
+              <div class="skill-card tilt" data-group="lang"><i class="devicon-csharp-plain colored"></i><span>C#</span></div>
+              <div class="skill-card tilt" data-group="lang"><i class="devicon-python-plain colored"></i><span>Python</span></div>
+              <div class="skill-card tilt" data-group="lang"><span class="txt-icon">{ }</span><span>Algorithms</span></div>
+              <div class="skill-card tilt" data-group="lang"><span class="txt-icon">[ ]</span><span>Data Structures</span></div>
+              <div class="skill-card tilt" data-group="tools"><i class="devicon-git-plain colored"></i><span>Git</span></div>
+              <div class="skill-card tilt" data-group="tools"><i class="devicon-github-original"></i><span>GitHub</span></div>
+              <div class="skill-card tilt" data-group="tools"><i class="devicon-vscode-plain colored"></i><span>VS Code</span></div>
+            </div>
+          </div>
         </div>
+      </section>
 
-      </div>
-    </section>
+      <!-- PROJECTS -->
+      <section id="projects" class="section section-alt">
+        <div class="container">
+          <div class="section-head">
+            <div>
+              <p class="kicker reveal">02 — Projects</p>
+              <h2 class="title reveal" style="--d: 0.1s">Things I have <em>built</em></h2>
+            </div>
+            <div class="tabs reveal" style="--d: 0.2s" id="projectFilter">
+              <button class="tab active" data-filter="all">All</button>
+              <button class="tab" data-filter="ongoing">In Progress</button>
+              <button class="tab" data-filter="completed">Completed</button>
+            </div>
+          </div>
 
-    <!-- ABOUT -->
-    <section id="about" class="section">
-      <h2>About Me</h2>
+          <div class="projects-grid" id="projectsGrid">
+            <article class="project-card reveal tilt" data-status="ongoing">
+              <div class="pc-top">
+                <span class="pc-num">01</span>
+                <span class="badge ongoing">In Progress</span>
+              </div>
+              <h3>Expense Tracker</h3>
+              <p>
+                Web application to track and manage personal expenses, with a
+                backend built on ASP.NET Core REST API and data handling through
+                SQL and Entity Framework Core.
+              </p>
+              <div class="chips"><span>C#</span><span>ASP.NET Core</span><span>EF Core</span><span>SQL</span><span>React</span></div>
+            </article>
 
-      <p>
-        Computer Science graduate focused on Software Engineering, Data Science,
-        and Problem Solving. Strong foundation in algorithms and growing interest
-        in scalable systems and cloud technologies.
-      </p>
+            <article class="project-card reveal tilt" style="--d: 0.1s" data-status="ongoing">
+              <div class="pc-top">
+                <span class="pc-num">02</span>
+                <span class="badge ongoing">In Progress</span>
+              </div>
+              <h3>E-commerce Platform</h3>
+              <p>
+                Full-stack online shopping platform with product, cart and order
+                management through REST APIs, using SQL and Entity Framework Core.
+              </p>
+              <div class="chips"><span>C#</span><span>ASP.NET Core</span><span>EF Core</span><span>SQL</span><span>React</span></div>
+            </article>
 
-      <div class="stats">
-        <div>
-          <h3>ICPC 2022</h3>
-          <p>Dhaka Regionalist</p>
+            <article class="project-card reveal tilt" style="--d: 0.2s" data-status="completed">
+              <div class="pc-top">
+                <span class="pc-num">03</span>
+                <span class="badge completed">Completed</span>
+              </div>
+              <h3>Business Management System</h3>
+              <p>
+                File-based CRUD system with structured data management, built
+                with optimized file handling for storage, retrieval and update
+                operations.
+              </p>
+              <div class="chips"><span>C++</span><span>OOP</span><span>File Handling</span></div>
+              <a href="https://github.com/Jahadi-Hasan-Joy" target="_blank" class="pc-link">
+                View Repository
+                <svg viewBox="0 0 24 24" class="icon"><path d="M7 17L17 7M8 7h9v9" /></svg>
+              </a>
+            </article>
+
+            <article class="project-card reveal tilt" style="--d: 0.3s" data-status="completed">
+              <div class="pc-top">
+                <span class="pc-num">04</span>
+                <span class="badge completed">Completed</span>
+              </div>
+              <h3>Rainfall Prediction using ML</h3>
+              <p>
+                Real-world meteorological dataset analysis with data cleaning,
+                preprocessing and EDA. Applied multiple regression and
+                classification models, reaching 86–88% accuracy with seasonal
+                climate insights.
+              </p>
+              <div class="chips"><span>Python</span><span>Pandas</span><span>NumPy</span><span>Matplotlib</span><span>Scikit-learn</span></div>
+              <a href="https://github.com/Jahadi-Hasan-Joy" target="_blank" class="pc-link">
+                View Repository
+                <svg viewBox="0 0 24 24" class="icon"><path d="M7 17L17 7M8 7h9v9" /></svg>
+              </a>
+            </article>
+          </div>
         </div>
+      </section>
 
-        <div>
-          <h3>500+</h3>
-          <p>Problems Solved</p>
+      <!-- CONTACT (Contact + Profiles) -->
+      <section id="contact" class="section contact">
+        <div class="container">
+          <p class="kicker light reveal">03 — Contact</p>
+          <h2 class="contact-title reveal" style="--d: 0.1s">
+            Let's build something <br /><em>together.</em>
+          </h2>
+          <p class="contact-lead reveal" style="--d: 0.2s">
+            I am open to C# ASP.NET Core Developer / Software Engineer roles.
+            If you have something interesting in mind, reach out.
+          </p>
+
+          <div class="contact-grid">
+            <a href="mailto:mdjihadihasan2551@gmail.com" class="contact-card reveal tilt">
+              <span class="cc-label">Email</span>
+              <span class="cc-value">mdjihadihasan2551@gmail.com</span>
+            </a>
+            <a href="tel:+8801648535245" class="contact-card reveal tilt" style="--d: 0.1s">
+              <span class="cc-label">Phone</span>
+              <span class="cc-value">+8801648535245</span>
+            </a>
+            <div class="contact-card reveal tilt" style="--d: 0.2s">
+              <span class="cc-label">Location</span>
+              <span class="cc-value">Rajshahi, Bangladesh</span>
+            </div>
+          </div>
+
+          <div class="profiles reveal">
+            <p class="profiles-title">Find me online</p>
+            <div class="profile-links">
+              <a href="https://github.com/Jahadi-Hasan-Joy" target="_blank" class="magnetic">GitHub</a>
+              <a href="https://www.linkedin.com/in/mdjahadihasanjoy/" target="_blank" class="magnetic">LinkedIn</a>
+              <a href="https://codeforces.com/profile/mdjihadihasan2551" target="_blank" class="magnetic">Codeforces</a>
+              <a href="https://leetcode.com/u/mdjihadihasan2551/" target="_blank" class="magnetic">LeetCode</a>
+              <a href="https://kenkoooo.com/atcoder/#/user/Jahadi_Hasan_Joy" target="_blank" class="magnetic">AtCoder</a>
+              <a href="https://www.codechef.com/users/joy_1321" target="_blank" class="magnetic">CodeChef</a>
+            </div>
+          </div>
         </div>
-
-        <div>
-          <h3>3.80</h3>
-          <p>CGPA</p>
-        </div>
-      </div>
-    </section>
-
-    <!-- PROFILES -->
-    <section id="profiles" class="section">
-      <h2>Coding Profiles</h2>
-
-      <div class="profile-links">
-        <a href="https://github.com/Jahadi-Hasan-Joy" target="_blank">GitHub</a>
-        <a href="https://codeforces.com/profile/mdjihadihasan2551" target="_blank">Codeforces</a>
-        <a href="https://leetcode.com/u/mdjihadihasan2551/" target="_blank">LeetCode</a>
-        <a href="https://www.linkedin.com/in/mdjahadihasanjoy/" target="_blank">LinkedIn</a>
-      </div>
-    </section>
-
-    <!-- CONTACT -->
-    <section id="contact" class="section">
-      <h2>Contact</h2>
-
-      <p>Email: mdjihadihasan2551@gmail.com</p>
-      <p>Phone: +8801648535245</p>
-      <p>Location: Bangladesh</p>
-    </section>
+      </section>
+    </main>
 
     <!-- FOOTER -->
-    <footer>
-      <p>© 2026 Md Jahadi Hasan Joy</p>
+    <footer class="footer">
+      <div class="container footer-inner">
+        <p>© 2026 Md Jahadi Hasan Joy. All rights reserved.</p>
+        <a href="#home" class="to-top">Back to top ↑</a>
+      </div>
     </footer>
 
     <script src="script.js"></script>
