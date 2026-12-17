@@ -6,7 +6,7 @@ My personal portfolio website, built with HTML, CSS and JavaScript.
 
 ## Sections
 
-- **About me:** background, CGPA 3.80, ICPC Asia Dhaka Regional 2022
+- **About me:** background, CGPA 3.80, ICPC Asia Dhaka Regional 2021 (Honorable Mention)
 - **Coding profiles:** links to my online judge accounts
 - **Contact**
 
