@@ -19,7 +19,7 @@ My personal portfolio website, built with HTML, CSS and JavaScript.
 | `script.js` | Interactivity |
 | `joy.png` | Profile photo (hero) |
 | `joy 03.jpg` | Older profile photo |
-| `Joy_Data_Analytics_CV.pdf` | Downloadable CV |
+| `Md_Jahadi_Hasan_Joy_CV.pdf` | Downloadable CV |
 
 ## Run it locally
 
